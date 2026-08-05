@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.69af2e24.css",
-    "main.js": "/static/js/main.e1595b6b.js",
+    "main.js": "/static/js/main.420ae935.js",
     "static/media/songpongMain.gif": "/static/media/songpongMain.90494c9b3922a02ae590.gif",
     "static/media/songpong2.gif": "/static/media/songpong2.b835b38562db605272e9.gif",
     "static/media/24.jpg": "/static/media/24.d0a0a9511009d3757279.jpg",
@@ -62,10 +62,10 @@
     "static/media/website_logo.svg": "/static/media/website_logo.9e4928ccd073bff46e659853ca0b9266.svg",
     "index.html": "/index.html",
     "main.69af2e24.css.map": "/static/css/main.69af2e24.css.map",
-    "main.e1595b6b.js.map": "/static/js/main.e1595b6b.js.map"
+    "main.420ae935.js.map": "/static/js/main.420ae935.js.map"
   },
   "entrypoints": [
     "static/css/main.69af2e24.css",
-    "static/js/main.e1595b6b.js"
+    "static/js/main.420ae935.js"
   ]
 }
