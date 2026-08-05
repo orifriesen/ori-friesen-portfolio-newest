@@ -3,13 +3,35 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "@animateicons/react": "^0.3.5",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fancyapps/ui": "^6.1.14",
+    "@mui/icons-material": "^9.0.1",
+    "@mui/material": "^9.0.1",
+    "@supabase/supabase-js": "^2.111.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^13.5.0",
+    "embla-carousel-auto-scroll": "^8.6.0",
+    "embla-carousel-autoplay": "^8.6.0",
+    "embla-carousel-react": "^8.6.0",
+    "framer-motion": "^12.43.0",
+    "katex": "^0.17.0",
+    "lucide-react": "^1.27.0",
+    "motion-icons-react": "^1.1.0",
+    "pdfjs-dist": "^4.10.38",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
+    "react-katex": "^3.1.0",
+    "react-pro-sidebar": "^1.1.0",
+    "react-responsive": "^10.0.1",
+    "react-router-dom": "^7.16.0",
     "react-scripts": "5.0.1",
+    "styled-components": "^6.4.2",
+    "typed.js": "^3.0.0",
+    "uikit": "^3.25.19",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
@@ -35,5 +57,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "eslint-plugin-jest": "^27.9.0"
   }
 }
